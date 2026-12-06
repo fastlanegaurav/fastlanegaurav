@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Gaurav Kumar </h1>
+<h1 align="center">Hi 👋, I'm Gaurav Kumar Singh </h1>
 <h3 align="center">A passionate DevOps/SRE Engineer. I have a keen interest in Cloud Computing, DevOps and automation. I am continuously learning various DevOps tools and methodologies, with the goal of developing and deploying production-ready applications.</h3>
 
 # 💻 Tech Stack:
